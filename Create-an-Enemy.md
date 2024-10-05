@@ -2,36 +2,6 @@
 
 Creating a custom enemy in this Godot project is a straightforward process, thanks to the modularity and reusable components provided in the codebase. Follow these steps to implement a new enemy type based on existing logic and scripts.
 
-### Prerequisites
-
-- **Godot**: Make sure to download the .NET version of Godot.
-
-### Getting Started
-
-1. **Clone the Repository**
-   
-   Clone this repository to your local machine.
-
-2. **Download Godot**
-
-   Go to the Godot Downloads page and download the latest version of the .NET Godot engine for your operating system.
-
-3. **Extract Godot**
-
-   Extract the downloaded Godot ZIP file to your desired directory.
-
-4. **Launch Godot**
-
-   Open the Godot executable from the folder where you extracted it.
-
-5. **Import the Project**
-
-   In the Godot project manager, click the Import button, then navigate to the folder where you cloned the repository.
-
-6. **Select the Project**
-
-   Once you’ve selected the project folder, click Import & Edit to load the project in Godot.
-
 ### Step 1: Create a New Scene for the Enemy
 
 1. **Duplicate an Existing Scene**:
