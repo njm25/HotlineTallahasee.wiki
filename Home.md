@@ -15,7 +15,7 @@ Our goal is to create an engaging experience by leveraging dynamic enemy behavio
   - **`modifier/`**: Implements effects that modify player or weapon properties.
   - **`player/`**: Contains scripts related to player controls and inventory.
   - **`weapons/`**: Represents different weapons and their associated projectiles.
-  - **`world/`**: Defines world elements like boundaries and camera control.
+  - **`world/`**: Defines world elements like boundaries and custom regions.
 
 ## Code Structure
 
