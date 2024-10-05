@@ -1,26 +1,3 @@
-# Getting Started
-
-Welcome to our Godot project! This guide will help you get started with setting up the environment, understanding the project's structure, and diving right in to contribute effectively.
-
-## Project Description
-
-This project is a game developed in Godot, focusing on modularity and reusability to ensure scalability and easy collaboration. The game consists of multiple components, such as different types of enemies, weapons, modifiers, and regions. Each of these elements is organized in a structured way to allow easy modification and extension.
-
-The goal is to create an engaging experience by leveraging dynamic enemy behaviors, customizable player modifiers, and diverse gameplay areas. We use the Godot engine with .NET capabilities, utilizing GDScript to extend functionalities for more complex interactions.
-
-## File Structure Overview
-
-- **`assets/`**: Contains all visual and audio assets for the game.
-- **`godotgif/`**: Manages animated GIFs used for visual effects.
-- **`objects/`**: Contains all in-game objects, including:
-  - **`box/`**: Represents a simple interactive box.
-  - **`enemies/`**: Defines various enemy types with different behaviors.
-  - **`maps/`**: Represents the different regions or levels in the game.
-  - **`modifier/`**: Implements effects that modify player or weapon properties.
-  - **`player/`**: Contains scripts related to player controls and inventory.
-  - **`weapons/`**: Represents different weapons and their associated projectiles.
-  - **`world/`**: Defines world elements like boundaries and camera control.
-
 ## Prerequisites
 
 - **Godot**: Make sure to download the .NET version of Godot.
