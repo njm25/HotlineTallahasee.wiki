@@ -51,12 +51,3 @@ The goal is to create an engaging experience by leveraging dynamic enemy behavio
 
    Once you’ve selected the project folder, click Import & Edit to load the project in Godot.
 
-## Next Steps
-
-After setting up the project, you can explore the following guides available in the documentation sidebar:
-
-- **[Guide to Creating a Custom Enemy](#)**: Learn how to create a new enemy using existing scripts and scenes.
-- **[Adding New Modifiers and Weapons](#)**: Find out how to extend player abilities or add new weapons.
-- **[Map and Region Design](#)**: Learn how to add new maps and integrate them with existing gameplay mechanics.
-
-Feel free to reach out to other team members if you have any questions or need assistance. We believe in collaboration and want to make sure everyone feels comfortable contributing to the project!
