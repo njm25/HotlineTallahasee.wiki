@@ -62,7 +62,3 @@ Creating a custom enemy in this Godot project is a straightforward process, than
 3. **Debugging**:
 
    - Use Godot's debugger and `print()` statements to identify any issues with movement, collisions, or behavior logic.
-
-### Summary
-
-By following these steps, you can create a custom enemy in your Godot project. You leveraged the existing enemy scripts and structures, which makes this process efficient and ensures your custom enemy integrates well into the existing codebase. With this guide, you should be able to create unique enemies that enhance the gameplay experience and add more depth to your project.
