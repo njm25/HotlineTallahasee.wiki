@@ -11,7 +11,7 @@ Our goal is to create an engaging experience by leveraging dynamic enemy behavio
 - **`objects/`**: Contains all in-game objects, including:
   - **`box/`**: Represents a simple interactive box.
   - **`enemies/`**: Defines various enemy types with different behaviors.
-  - **`maps/`**: Represents the different regions or levels in the game.
+  - **`maps/`**: Represents the main game logic which is attached to the each map.
   - **`modifier/`**: Implements effects that modify player or weapon properties.
   - **`player/`**: Contains scripts related to player controls and inventory.
   - **`weapons/`**: Represents different weapons and their associated projectiles.
