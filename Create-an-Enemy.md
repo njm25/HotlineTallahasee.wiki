@@ -1,5 +1,3 @@
-**Guide to Creating a Custom Enemy in the Godot Project**
-
 Creating a custom enemy in this Godot project is a straightforward process, thanks to the modularity and reusable components provided in the codebase. Follow these steps to implement a new enemy type based on existing logic and scripts.
 
 ### Step 1: Create a New Scene for the Enemy
