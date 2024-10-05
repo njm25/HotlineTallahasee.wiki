@@ -27,7 +27,3 @@ Our goal is to create an engaging experience by leveraging dynamic enemy behavio
 ## Getting Started
 
 If you're new to the project, go to the [Getting Started Guide](./Getting-Started) to learn how to download, set up, and import the project into Godot.
-
-## Summary
-
-The project is designed for modularity and ease of extension, allowing developers to easily add new enemies, weapons, modifiers, and gameplay areas. By organizing the game elements into distinct components, the codebase ensures a consistent approach for future updates and new features.
